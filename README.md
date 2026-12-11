@@ -2,7 +2,7 @@
 
 > Três projetos que respondem perguntas reais de uma rede de cafeterias com **SQL**, **painel no Looker Studio** e **Python**. Os dados são fictícios e foram criados para estudo.
 
-**Sobre mim:** Juliana Souza *(personagem do livro)* · analista de dados júnior em formação · ex-assistente administrativa que montava relatórios no Excel “no braço” e decidiu automatizar o que fazia. Procuro minha primeira vaga de **Analista de Dados Júnior**.
+**Sobre mim:** *[Seu nome]* · analista de dados júnior em formação · vim do administrativo, onde montava relatórios no Excel “no braço”, e aprendi a automatizar o que fazia. Procuro minha primeira vaga de **Analista de Dados Júnior**.
 
 📫 linkedin.com/in/seu-perfil · seu.email@exemplo.com
 
