@@ -1,0 +1,6 @@
+# Dados de clientes nunca vão para o GitHub (mesmo fictícios: é o hábito certo)
+clientes*.csv
+lista_cupons*.csv
+# Chaves e credenciais
+*.json
+.env
